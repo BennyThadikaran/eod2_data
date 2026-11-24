@@ -1,8 +1,8 @@
 {
-  "lastUpdate": "2026-11-13T00:00:00+05:30",
-  "market_breadth_last_update": "2026-11-13T00:00:00+05:30",
+  "lastUpdate": "2026-11-24T00:00:00+05:30",
+  "market_breadth_last_update": "2026-11-24T00:00:00+05:30",
   "last_holiday_update": "",
-  "data-version": 3.6,
+  "data-version": 3.7,
   "year": 2026,
   "holidays": {
     "15-Jan-2026": "Municipal Corporation Election - Maharashtra",
@@ -26,5 +26,7 @@
     "24-Nov-2026": "Prakash Gurpurb Sri Guru Nanak Dev",
     "25-Dec-2026": "Christmas"
   },
-  "DLV_PENDING_DATES": []
+  "DLV_PENDING_DATES": [],
+  "special_sessions": [],
+  "special_sessions_last_update": "2026-11-24"
 }
