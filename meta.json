@@ -1,6 +1,6 @@
 {
-  "lastUpdate": "2026-12-23T00:00:00+05:30",
-  "market_breadth_last_update": "2026-12-18T00:00:00+05:30",
+  "lastUpdate": "2026-12-24T00:00:00+05:30",
+  "market_breadth_last_update": "2026-12-24T00:00:00+05:30",
   "last_holiday_update": "",
   "data-version": 3.7,
   "year": 2026,
@@ -28,7 +28,7 @@
   },
   "DLV_PENDING_DATES": [],
   "special_sessions": [],
-  "special_sessions_last_update": "2026-12-23",
+  "special_sessions_last_update": "2026-12-24",
   "equityActions": [
     {
       "bcEndDate": "-",
